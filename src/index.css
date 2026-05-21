@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme {
+  --color-saju-50: #f0f4ff;
+  --color-saju-100: #dfe6ff;
+  --color-saju-200: #c6d2ff;
+  --color-saju-300: #a1b5ff;
+  --color-saju-400: #7a8eff;
+  --color-saju-500: #5a63f5;
+  --color-saju-600: #4a42eb;
+  --color-saju-700: #3e34cf;
+  --color-saju-800: #332da7;
+  --color-saju-900: #2d2a84;
+  --color-saju-950: #0f0d3d;
+
+  --color-ink-900: #0a0b14;
+  --color-ink-800: #10121f;
+  --color-ink-700: #161828;
+  --color-ink-600: #1e2138;
+  --color-ink-500: #282c4a;
+
+  --color-gold-50: #fffbeb;
+  --color-gold-100: #fef3c7;
+  --color-gold-200: #fde68a;
+  --color-gold-300: #fcd34d;
+  --color-gold-400: #fbbf24;
+  --color-gold-500: #f59e0b;
+  --color-gold-600: #d97706;
+  --color-gold-700: #b45309;
+  --color-gold-800: #92400e;
+  --color-gold-900: #78350f;
+
+  --font-serif-kr: "Noto Serif KR", "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0a0b14; }
+::-webkit-scrollbar-thumb { background: #3e34cf; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #5a63f5; }
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes pulse-soft {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1; }
+}
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes glow-border {
+  0%, 100% { border-color: rgba(251, 191, 36, 0.3); }
+  50% { border-color: rgba(251, 191, 36, 0.7); }
+}
+
+.anim-fade-in-up { animation: fadeInUp 0.5s ease-out both; }
+.anim-fade-in { animation: fadeIn 0.4s ease-out both; }
+.anim-pulse { animation: pulse-soft 2.5s ease-in-out infinite; }
+.anim-spin-slow { animation: spin-slow 30s linear infinite; }
+.anim-glow { animation: glow-border 2s ease-in-out infinite; }
+.delay-1 { animation-delay: .1s; }
+.delay-2 { animation-delay: .2s; }
+.delay-3 { animation-delay: .3s; }
+.delay-4 { animation-delay: .4s; }
+.delay-5 { animation-delay: .5s; }
+.delay-6 { animation-delay: .6s; }
+.delay-7 { animation-delay: .7s; }
+.delay-8 { animation-delay: .8s; }
+
+.glass {
+  background: rgba(10, 11, 20, 0.65);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(90, 99, 245, 0.15);
+}
+.glass-card {
+  background: rgba(16, 18, 31, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(90, 99, 245, 0.12);
+  transition: all 0.3s ease;
+}
+.glass-card:hover {
+  border-color: rgba(90, 99, 245, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(90, 99, 245, 0.1);
+}
+
+.gold-text {
+  background: linear-gradient(135deg, #fcd34d, #fbbf24, #f59e0b, #fbbf24);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.element-wood { color: #4ade80; }
+.element-fire { color: #f87171; }
+.element-earth { color: #fbbf24; }
+.element-metal { color: #d4d4d8; }
+.element-water { color: #60a5fa; }
+
+@media print {
+  body { background: white !important; color: black !important; }
+  .no-print { display: none !important; }
+  .glass, .glass-card { background: white !important; border: 1px solid #ddd !important; }
+}
